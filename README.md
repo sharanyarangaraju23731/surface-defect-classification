@@ -33,10 +33,15 @@ Project Structure
 
 
 ├── src/
+
 ├── results/
+
 ├── run.py
+
 ├── predict.py
+
 ├── requirements.txt
+
 └── README.md
 
 
